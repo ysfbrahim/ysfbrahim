@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <img class="image-gradient" src="png\gradient.png" alt="gradient" />
+    <div class="layer-blur"></div>
+
+    <div class="container">
+      <header>
+        <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">MOBO</h1>
+
+        <nav>
+          <a
+            data-aos="fade-down"
+            data-aos-duration="1500"
+            href="navigation/motherboard.html"
+            >MOTHERBOARD</a
+          >
+          <a data-aos="fade-down" data-aos-duration="2000" href="cpu/cpu.html"
+            >CPU</a
+          >
+          <a data-aos="fade-down" data-aos-duration="2250" href="ram/ram.html"
+            >RAM</a
+          >
+          <a
+            data-aos="fade-down"
+            data-aos-duration="2500"
+            href="navigation/ssd.html"
+            >SSD</a
+          >
+        </nav>
+
+        <button
+          data-aos="fade-down"
+          data-aos-duration="2750"
+          class="btn-strt-seite"
+          aria-label="Sign In"
+        >
+          Start Seite
+        </button>
+      </header>
+
+      <main>
+        <div class="hero">
+          <div class="content-wrapper">
+            <div class="content">
+              <div
+                data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"
+                data-aos-duration="1500"
+                class="tags"
+              >
+                <div class="tag">WELCOME</div>
+              </div>
+
+              <h1
+                data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"
+                data-aos-duration="2000"
+              >
+                PC
+              </h1>
+              <p
+                data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"
+                data-aos-duration="2500"
+                class="description"
+              >
+                What is in the PC?
+              </p>
+
+              <div
+                data-aos="fade-zoom-in"
+                data-aos-easing="ease-in-back"
+                data-aos-delay="300"
+                data-aos-offset="0"
+                data-aos-duration="3000"
+                class="buttons"
+              >
+                <a href="#documentation" class="btn-get-started"
+                  >Documentation</a
+                >
+                <a href="#get-started" class="btn-signing-main">Get Started</a>
+              </div>
+            </div>
+          </div>
+          <!--3D MODEL MOTHERBOARD-->
+          <div
+            data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back"
+            data-aos-delay="300"
+            data-aos-offset="0"
+            data-aos-duration="3000"
+            class="pc"
+            id="pc1"
+            aria-label="3dpc"
+          ></div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="javascript pc1/main.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
